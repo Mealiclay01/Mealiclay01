@@ -35,7 +35,7 @@ If I do something twice, I automate it.
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**vLLM GPU Autoscaler**](https://github.com/Mealiclay01/project-2-gpu-autoscaler) | Scales vLLM replicas with KEDA on KV-cache pressure and queue depth instead of CPU. Includes a mock mode that runs without a GPU. | Go · KEDA · Prometheus · Kubernetes |
+| [**vLLM GPU Autoscaler**](https://github.com/Mealiclay01/vllm-gpu-autoscaler) | Scales vLLM replicas with KEDA on KV-cache pressure and queue depth instead of CPU. Includes a mock mode that runs without a GPU. | Go · KEDA · Prometheus · Kubernetes |
 | [**WolrdPulse**](https://github.com/Mealiclay01/wolrdpulse) | MCP server that gives coding agents cloud outage status, DNS-over-HTTPS, TLS certificate and edge-timing checks. Hosted at [wolrdpulse.app](https://wolrdpulse.app/en). | TypeScript · MCP |
 | [**Kubernetes AI Operator in C**](https://github.com/Mealiclay01/custom-k8s-ai-operator) | Operator that watches `LocalLLM` resources and provisions model storage, GPU scheduling, and a Deployment and Service for the inference runtime. | C · libcurl · cJSON · Kubernetes |
 | [**DontCloseMe**](https://github.com/Mealiclay01/DontCloseMe) | macOS menu bar app that stops a lid close from killing a running AI coding agent. | Swift · IOKit · macOS |
